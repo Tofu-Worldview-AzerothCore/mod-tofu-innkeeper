@@ -1,5 +1,5 @@
 /*
- * wow-tofuworld-innkeeper (deployed as mod-tofu-innkeeper)
+ * mod-tofu-innkeeper
  *
  * Kreemo <Innkeeper>, creature entry 900003, ScriptName npc_tofu_innkeeper.
  * Root page: the greeting, the stock innkeeper buttons (bind hearthstone, vendor when the creature has npc_vendor rows, Hallow's End trick-or-treat), then the menu buttons.
@@ -61,7 +61,7 @@ namespace TofuInnkeeper
     constexpr uint32 ACTION_ROOT = 4;
     constexpr uint32 ACTION_NODE_BASE = 100;
 
-    constexpr char const* OLD_KEY_PREFIX = "TofuInnkeeper.Menu.";  // menus before 2026-12-06; now ignored
+    constexpr char const* OLD_KEY_PREFIX = "TofuInnkeeper.Menu.";  // old menu format; ignored
 
     // Conf values and the menu tree, replaced as a whole at every load.
     struct State

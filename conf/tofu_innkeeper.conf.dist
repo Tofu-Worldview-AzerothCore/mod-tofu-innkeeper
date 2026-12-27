@@ -1,7 +1,7 @@
 [worldserver]
 
 ###################################################################################################
-# wow-tofuworld-innkeeper (mod-tofu-innkeeper)
+# mod-tofu-innkeeper
 #
 # Kreemo <Innkeeper>, creature entry 900003. His menu buttons are in the YAML file named by TofuInnkeeper.MenuFile. Every key here and the menu file are read at startup and again on .reload config (in-game chat or the worldserver console), so edits go live without a rebuild or restart, and players never need to delete their Cache folder.
 #
@@ -39,14 +39,14 @@ TofuInnkeeper.VendorLabel = ""
 TofuInnkeeper.BackLabel = "Back"
 
 #    TofuInnkeeper.TextIdBase
-#        Description: First of the 100 text IDs the module uses (the first page, then one per menu entry). The range must not be used by any npc_text row. Registered for Tofu Worldview: 900100 to 900199.
+#        Description: First of the 100 text IDs the module uses (the first page, then one per menu entry). The range must not be used by any npc_text row.
 #        Default:     900100
 
 TofuInnkeeper.TextIdBase = 900100
 
 #    TofuInnkeeper.MenuFile
 #        Description: The YAML file that holds every menu button after the stock ones (pages with their text, teleports, and vendor buttons), in the order they appear. A plain file name is looked up in configs/modules; a full path is used as is. Start from tofu_innkeeper_menu.yml.dist (format described at its top); the build does not copy it, so create the live file once by hand. Read at startup and on .reload config; if the file is missing or broken at a reload, the previous menu stays, and at startup Kreemo then shows only his stock buttons.
-#                     Before 2026-12-06 the menus were TofuInnkeeper.Menu.<id>.<Field> keys in this file; such keys are now ignored with a warning.
+#                     Old-format TofuInnkeeper.Menu.<id>.<Field> keys in this file are ignored with a warning.
 #        Default:     "tofu_innkeeper_menu.yml"
 
 TofuInnkeeper.MenuFile = "tofu_innkeeper_menu.yml"

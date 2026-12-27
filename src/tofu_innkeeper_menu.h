@@ -1,4 +1,4 @@
-/* Tofu Worldview: Kreemo's menu tree, read from a YAML file (tofu_innkeeper_menu.yml). Only standard headers here, so the parser builds and tests without the core. The format is the A.R.T.H.A.S menu format (mod-pocket-portal) plus a long form for page text, vendor buttons, and hide distances; it is described at the top of conf/tofu_innkeeper_menu.yml.dist. */
+/* Tofu Worldview: Kreemo's menu tree, read from a YAML file (tofu_innkeeper_menu.yml). Only standard headers here, so the parser builds without the core. The format is the A.R.T.H.A.S menu format (mod-pocket-portal) plus a long form for page text, vendor buttons, and hide distances; it is described at the top of conf/tofu_innkeeper_menu.yml.dist. */
 
 #ifndef TOFU_INNKEEPER_MENU_H
 #define TOFU_INNKEEPER_MENU_H
